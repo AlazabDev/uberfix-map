@@ -1,0 +1,10 @@
+{
+  "name": "UberFix Maps Services",
+  "description": "منصة أوبرفيكس لخدمات الصيانة المعمارية الفورية - اطلب أقرب فني سباكة، نجارة، كهرباء، دهانات أو تركيب بلاط في منطقتك عبر الخريطة التفاعلية.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
